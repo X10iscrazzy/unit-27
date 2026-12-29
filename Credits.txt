@@ -1,0 +1,41 @@
+UNIT 27 - THIRD-PARTY CREDITS
+
+"S.W.A.T. Operator" by SpatialNeglect (jeandiz)
+https://sketchfab.com/3d-models/swat-operator-9e82fabf26194896b5ad4a364d864eab
+Licensed under Creative Commons Attribution 4.0: https://creativecommons.org/licenses/by/4.0/
+Uses the M4 carbine by bobeer (CC BY, https://skfb.ly/6TsXs) and clothing and tactical pieces
+shared by ErhanMatur, Bzovius, SrGeneroso, shedmon, Albin and Mayess.
+Changes made: new skeleton, simplified and smoothed meshes, patches removed, textures resized and recoloured.
+
+Building materials and props from Poly Haven (https://polyhaven.com), released under CC0.
+
+Furniture, props, surfaces and skies: Poly Haven (polyhaven.com), CC0
+Gunshots: The Free Firearm Sound Library, CC0. Magazine and bolt recordings: OpenGameArt.org contributors, CC0
+Hostage and suspect characters: Microsoft Rocketbox Avatar Library, MIT License (full text below)
+DLSS: NVIDIA. (c) NVIDIA Corporation. NVIDIA, RTX and DLSS are trademarks of NVIDIA Corporation.
+Voices: no computer-made voices are used. Recorded lines belong to the people who spoke them.
+
+Microsoft Rocketbox license
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Footsteps: "Red Library: Footsteps 1", USC Cinema and Sunset Editorial Collection, archive.org/details/Red_Library_Footsteps_1 (CC0 1.0). Cut and mixed for this game.
