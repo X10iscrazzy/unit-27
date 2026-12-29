@@ -39,3 +39,8 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Footsteps: "Red Library: Footsteps 1", USC Cinema and Sunset Editorial Collection, archive.org/details/Red_Library_Footsteps_1 (CC0 1.0). Cut and mixed for this game.
+
+Voices, all recorded by real people. Cut, levelled and slightly pitched for this game.
+Suspects and hostages: "Super Dialogue Audio Pack" by Dillon Becker, dillonbecker.com, with Alex Brodie, Ian Lampert, Sean Lenhart and Meghan Christian. CC BY 4.0, creativecommons.org/licenses/by/4.0
+Threats and warnings: "NPC Guards (Warning Phrases)" and "The Alerted NPC (Male)" by VoiceBosch, voicebosch.itch.io. CC BY-SA 4.0, creativecommons.org/licenses/by-sa/4.0. The cut versions in this game are under the same licence.
+Officers and command: "Bark Bites, Commander Claw" by overdosemp3, voiced by PowerPinch, overdosemp3.itch.io/bark-bites. CC BY 4.0, creativecommons.org/licenses/by/4.0
